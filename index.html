@@ -1,0 +1,637 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TravelWithUs</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style1.css">
+  <link rel="icon" href="icon2.jpg">
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" />
+  <!-- Google fonts up -->
+  <!-- Bootstrap -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+    crossorigin="anonymous"></script>
+  <!-- fontaswm -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+
+</head>
+
+
+<body>
+  <script src="https://www.gstatic.com/dialogflow-console/fast/messenger/bootstrap.js?v=1"></script>
+  <df-messenger intent="WELCOME" chat-title="TravelWithUsBot" agent-id="6e445930-7207-40d1-858f-c3ac990e51c7"
+    language-code="en"></df-messenger>
+
+  <nav class="navbar navbar-expand-lg navbar-dark fixed-top" style="background: linear-gradient(to right, #0e7490, #3b82f6, #4f46e5);
+">
+    <div class="container-fluid">
+      <a class="navbar-brand text-white" href="#"><b>Travel</b>WithUs</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
+        aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarSupportedContent">
+
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+
+          <li class="nav-item">
+            <a class="nav-link active text-white" aria-current="page" href="#Home">Home</a>
+          </li>
+
+          <li class="nav-item dropdown">
+            <a class="nav-link active dropdown-toggle text-white" href="#" role="button" data-bs-toggle="dropdown">
+              Destinations
+            </a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="#destinations">Balli</a></li>
+              <li><a class="dropdown-item" href="#destinations">Australia</a></li>
+              <li><a class="dropdown-item" href="#destinations">Dubai</a></li>
+              <li><a class="dropdown-item" href="#destinations">Paris</a></li>
+            </ul>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link active text-white" href="#features">Features</a>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link active text-white" href="#footer">Contact</a>
+          </li>
+
+        </ul>
+
+        <form class="d-flex ms-3" role="search">
+          <input class="form-control me-2" type="search" placeholder="Search">
+          <button class="btn btn-outline-light" type="submit">Search</button>
+        </form>
+      </div>
+    </div>
+  </nav>
+  <!-- NAV complted -->
+  <section id="Home">
+    <div class="card text-bg-dark rounded-0 border-0 hero-section ">
+      <img src="cover image.jpg" class="card-img rounded-0" alt="...">
+      <div class="card-img-overlay d-flex flex-column align-items-center justify-content-center text-center">
+        <div class="container-fluid px-4">
+          <h1 class="fw-bold text-center text-white display-5 display-md-3" id="Explore">Explore The World With The
+            Experts</h1>
+          <h2 class="text-center fs-5 fs-lg-3">Your journey begins here</h2>
+          <p class="fw-bold">Discover amazing destinations, plan your trips easily, and explore the world with
+            confidence. TravelWithUs helps you find the best places, deals, and travel experiences.</p>
+
+          <a href="#package" class="btn btn-warning btn-lg m-2" id="Search">
+            Start Your Adventure
+          </a>
+          <div class="container text-center mt-5">
+            <div class="row mt-5 g-4 justify-content-center">
+
+              <div class="col-lg-3 col-md-4 col-12">
+                <div class="card bg-transparent text-white border-light bg-opacity-25">
+                  <div class="card-body d-flex align-items-center">
+                    <i class="bi bi-globe fs-1 me-3"></i>
+                    <div>
+                      <h5 class="mb-0">100+</h5>
+                      <p class="mb-0 text-white">Destinations</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="col-lg-3 col-md-4 col-12">
+                <div class="card bg-transparent text-white border-light bg-opacity-25">
+                  <div class="card-body d-flex align-items-center">
+                    <i class="bi bi-airplane fs-1 me-3"></i>
+                    <div>
+                      <h5 class="mb-0">5,000+</h5>
+                      <p class="mb-0 text-white">Happy Travelers</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="col-lg-3 col-md-4 col-12">
+                <div class="card bg-transparent text-white border-light bg-opacity-25">
+                  <div class="card-body d-flex align-items-center">
+                    <i class="bi bi-star-fill fs-1 text-warning me-3"></i>
+                    <div>
+                      <h5 class="mb-0">4.9</h5>
+                      <p class="mb-0 text-white">Customer Rating</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- Hero page completed -->
+  <section id="package" style="background: linear-gradient(to right, #dfe2fe, #b1cbfa, #8e98f5);">
+    <div class="text-center py-3" id="packageheading">
+      <h1 class="fw-bold display-5 text-primary">Packages</h1>
+      <p class="text-muted fs-5">Explore It</p>
+    </div>
+    <div class="container">
+
+      <div class="container text-center">
+        <h1 class="fs-5 p-3 fw-bold">OUR PACKAGES</h1>
+        <div class="row g-4 mt-3">
+          <div class="col-lg-4 col-md-6 col-12 d-flex justify-content-center">
+
+            <div class="card text-center mb-3" style="width: 18rem;" id="card">
+              <img src="shiva_statue_1200x675.jpg" class="card-img-top" alt="...">
+
+              <div class="card-body">
+                <h5 class="card-title">Coimbatore Family Tour</h5>
+                <p class="card-title fw-bold text-success"><i class="bi bi-currency-rupee"></i>15,000
+                </p>
+                <p class="card-text">2 Day, 3 Nights.</p>
+                <a href="#" class="btn btn-warning">Book Tour</a>
+              </div>
+            </div>
+          </div>
+          <div class="col justify-content-center d-flex">
+            <div class="card text-center mb-3" style="width: 18rem;" id="card">
+              <img src="kerala.jpg" class="card-img-top" alt="...">
+
+              <div class="card-body">
+                <h5 class="card-title">Kerala Family Tour</h5>
+                <p class="card-title fw-bold text-success"><i class="bi bi-currency-rupee"></i>10,000
+                </p>
+                <p class="card-text">2 Day, 3 Nights.</p>
+                <a href="#" class="btn btn-warning">Book Tour</a>
+              </div>
+            </div>
+          </div>
+          <div class="col justify-content-center d-flex">
+            <div class="card text-center mb-3" style="width: 18rem;" id="card">
+              <img src="banglore resized.jpg" class="card-img-top" alt="...">
+
+              <div class="card-body">
+                <h5 class="card-title">bangalore Family Tour</h5>
+                <p class="card-title fw-bold text-success"><i class="bi bi-currency-rupee"></i>17,000
+                </p>
+                <p class="card-text">2 Day, 3 Nights.</p>
+                <a href="#" class="btn btn-warning">Book Tour</a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="row">
+          <div class="col justify-content-center d-flex">
+            <div class="card text-center mb-3" style="width: 18rem;" id="card">
+              <img src="DUBAI RESIZED.jpg" class="card-img-top" alt="...">
+
+              <div class="card-body">
+                <h5 class="card-title">Dubai Family Tour</h5>
+                <p class="card-title fw-bold text-success"><i class="bi bi-currency-rupee"></i>25,000
+                </p>
+                <p class="card-text">2 Day, 3 Nights.</p>
+                <a href="#" class="btn btn-warning">Book Tour</a>
+              </div>
+            </div>
+          </div>
+          <div class="col justify-content-center d-flex">
+            <div class="card text-center mb-3" style="width: 18rem;" id="card">
+              <img src="maildives resized.jpg" class="card-img-top" alt="...">
+
+              <div class="card-body">
+                <h5 class="card-title">Maldives Family Tour</h5>
+                <p class="card-title fw-bold text-success"><i class="bi bi-currency-rupee"></i>32,000
+                </p>
+                <p class="card-text">2 Day, 3 Nights.</p>
+                <a href="#" class="btn btn-warning">Book Tour</a>
+              </div>
+            </div>
+          </div>
+          <div class="col justify-content-center d-flex">
+            <div class="card text-center mb-3" style="width: 18rem;" id="card">
+              <img src="paris resized.jpg" class="card-img-top" alt="...">
+
+              <div class="card-body">
+                <h5 class="card-title">Paris Family Tour</h5>
+                <p class="card-title fw-bold text-success"><i class="bi bi-currency-rupee"></i>33,000
+                </p>
+                <p class="card-text">2 Day, 3 Nights.</p>
+                <a href="#" class="btn btn-warning">Book Tour</a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="row">
+          <div class="col justify-content-center d-flex">
+            <div class="card text-center mb-3" style="width: 18rem;" id="card">
+              <img src="NZ Resized.jpg" class="card-img-top" alt="...">
+
+              <div class="card-body">
+                <h5 class="card-title">New Zealand Family Tour</h5>
+                <p class="card-title fw-bold text-success"><i class="bi bi-currency-rupee"></i>35,000
+                </p>
+                <p class="card-text">2 Day, 3 Nights.</p>
+                <a href="#" class="btn btn-warning">Book Tour</a>
+              </div>
+            </div>
+          </div>
+          <div class="col justify-content-center d-flex">
+            <div class="card text-center mb-3" style="width: 18rem;" id="card">
+              <img src="NEW YORK RESIZED.jpg" class="card-img-top" alt="...">
+
+              <div class="card-body">
+                <h5 class="card-title">New York Family Tour</h5>
+                <p class="card-title fw-bold text-success"><i class="bi bi-currency-rupee"></i>38,000
+                </p>
+                <p class="card-text">2 Day, 3 Nights.</p>
+                <a href="#" class="btn btn-warning">Book Tour</a>
+              </div>
+            </div>
+          </div>
+          <div class="col justify-content-center d-flex">
+            <div class="card text-center mb-3" style="width: 18rem;" id="card">
+              <img src="AU resized.jpg" class="card-img-top" alt="...">
+
+              <div class="card-body">
+                <h5 class="card-title">Australia Family Tour</h5>
+                <p class="card-title fw-bold text-success"><i class="bi bi-currency-rupee"></i>37,000
+                </p>
+                <p class="card-text">2 Day, 3 Nights.</p>
+                <a href="#" class="btn btn-warning">Book Tour</a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <a href="https://troll.is/?msclkid=3c1e51e38a3115cd9488384d499efe10" target="_blank" class="text-light fw-bold "
+          style="text-decoration: none;">
+          Click to explore more <i class="bi bi-arrow-right-short"></i>
+
+        </a>
+      </div>
+
+      </a>
+    </div>
+
+  </section>
+  <!-- Package completed -->
+  <Section class="form">
+
+
+    <div class="container col-md-8 bg-opacity-10 p-5 rounded shadow-lg m-5">
+      <h1 class="p-3 fw-bold text-light">Book Your Trip</h1>
+      <p class=" fs-5 fs-lg-3 fw-bold text-light">Plan your Leave vacation with <b> Us </b></p>
+
+      <form>
+        <div class="input-group mb-2">
+          <span class="input-group-text">
+            <i class="bi bi-person"></i> <!-- 🔴 CHANGED icon -->
+          </span>
+          <input type="text" class="form-control" required placeholder="Full Name" aria-label="Username"
+            aria-describedby="visible-addon">
+          <input type="text" class="form-control d-none" placeholder="Hidden input" aria-label="Hidden input"
+            aria-describedby="visible-addon">
+        </div>
+
+        <div class="input-group mb-2">
+          <span class="input-group-text">
+            <i class="bi bi-envelope"></i> <!-- 🔴 CHANGED icon -->
+          </span>
+          <input type="email" class="form-control" placeholder="Email" aria-label="Email"
+            aria-describedby="visible-addon" required>
+          <input type="email" class="form-control d-none" placeholder="Hidden input" aria-label="Hidden input"
+            aria-describedby="visible-addon">
+        </div>
+
+        <div class="input-group mb-2">
+          <span class="input-group-text">
+            <i class="bi bi-telephone"></i> <!-- 🔴 CHANGED icon -->
+          </span>
+
+          <input type="tel" class="form-control" placeholder="Phone Number" aria-label="tel"
+            aria-describedby="visible-addon" required pattern="[0-9]{10}">
+          <input type="tel" class="form-control d-none" placeholder="Hidden input" aria-label="Hidden input"
+            aria-describedby="visible-addon">
+        </div>
+        <div class="row mb-2">
+          <div class="col">
+            <div class="col-auto">
+              <label class="visually-hidden" for="autoSizingSelect">From</label>
+              <select class="form-select" required id="autoSizingSelect">
+                <option value="">From...</option>
+                <option value="1">Coimbatore</option>
+                <option value="2">Chennai</option>
+                <option value="3">Bangalore</option>
+              </select>
+            </div>
+          </div>
+          <div class="col">
+            <div class="col-auto">
+              <label class="visually-hidden" for="autoSizingSelect">Destination</label>
+              <select class="form-select" required id="autoSizingSelect">
+                <option value="">Destination...</option>
+                <option value="1">Bangalore</option>
+                <option value="2">Coimbatore</option>
+                <option value="3">Chennai</option>
+                <option value="4">Dubai</option>
+                <option value="5">Paris</option>
+                <option value="6">Australia</option>
+                <option value="7">Kerala</option>
+                <option value="8">Maldives</option>
+
+              </select>
+            </div>
+          </div>
+
+
+        </div>
+        <div class="input-group mb-2">
+          <span class="input-group-text" id="visible-addon"><span class="material-symbols-outlined">
+              <i class="bi bi-calendar"></i>
+
+            </span></span>
+          <input type="date" required class="form-control" placeholder="Phone Number" aria-label="tel"
+            aria-describedby="visible-addon">
+          <input type="tel" class="form-control d-none" placeholder="Hidden input" aria-label="Hidden input"
+            aria-describedby="visible-addon">
+        </div>
+        <div class="row mb-2">
+          <div class="col">
+            <div class="input-group">
+              <span class="input-group-text" id="visible-addon"><span class="material-symbols-outlined">
+                  <i class="bi bi-person-add"></i>
+                </span></span>
+              <input type="number" class="form-control" placeholder="Number of Travelers" aria-label="tel"
+                aria-describedby="visible-addon" required min="1" max="10">
+              <input type="number" class="form-control d-none" placeholder="Hidden input" aria-label="Hidden input"
+                aria-describedby="visible-addon">
+            </div>
+          </div>
+          <div class="col">
+            <div class="input-group">
+              <span class="input-group-text" id="visible-addon"><span class="material-symbols-outlined">
+                </span><i class="bi bi-star-fill"></i>
+              </span>
+              <div class="col">
+                <div class="col-auto">
+                  <label class="visually-hidden" for="autoSizingSelect">Package</label>
+                  <select class="form-select" id="autoSizingSelect" required>
+                    <option value="">Package Type...</option>
+                    <option value="1">Standard</option>
+                    <option value="2">Deluxe</option>
+                    <option value="3">Premium</option>
+
+                  </select>
+                </div>
+              </div>
+
+            </div>
+          </div>
+
+        </div>
+        <div class="form-floating mb-2 d-flex text-center">
+          <textarea class="form-control" placeholder="Leave a comment here" id="floatingTextarea"></textarea>
+          <label for="floatingTextarea">Special Requests Add Up here</label>
+        </div>
+
+        <button type="submit"
+          class="btn btn-primary w-100 d-flex text-center align-items-center justify-content-center">Submit</button>
+      </form>
+
+    </div>
+
+    </div>
+
+
+
+    </div>
+
+  </Section>
+  <!-- booking page completed -->
+  <section id="destinations" style="background: linear-gradient(to right, #dfe2fe, #b1cbfa, #8e98f5);">
+
+    <div class="text-center py-5">
+      <h1 class="fw-bold display-5 text-primary">Discover Popular Destinations</h1>
+      <p class="text-muted fs-5">Experience the world's most breathtaking places</p>
+    </div>
+    <div id="carouselExampleSlidesOnly" class="carousel slide" data-bs-ride="carousel">
+
+      <div class="carousel-inner">
+        <div class="carousel-item active">
+          <img src="Maafusi4.jpg" class="d-block w-100" alt="...">
+          <div class="carousel-caption d-none d-md-block">
+            <h5>Balli - Maafushi Island</h5>
+            <p><b>Maafushi Island</b> is one of the most popular local islands in the Maldives. It is famous for its
+              white sandy beaches, crystal-clear turquoise waters, and exciting water sports. Travelers love this island
+              because it offers an affordable way to experience the beauty of the Maldives.</p>
+          </div>
+        </div>
+        <div class="carousel-item">
+          <img src="paris_eiffel_1200x656.jpg" class="d-block w-100" alt="...">
+          <div class="carousel-caption d-none d-md-block">
+            <h5>Paris - Eiffel Tower</h5>
+            <p><b>The Eiffel Tower </b> is the most iconic landmark in Paris, France. Built in 1889 for the World's
+              Fair, it is one of the most visited monuments in the world. Standing about 330 meters tall, the tower
+              offers breathtaking panoramic views of the city and is a symbol of romance and beauty.</p>
+          </div>
+        </div>
+        <div class="carousel-item">
+          <img src="dubai_burj_al_arab_1200x656.jpg" class="d-block w-100" alt="...">
+          <div class="carousel-caption d-none d-md-block">
+            <h5>Dubai - Burj Khalifa</h5>
+            <p><b>The Burj Khalifa </b>is the tallest building in the world and the most iconic landmark in Dubai,
+              United Arab Emirates. Standing at 828 meters, this architectural masterpiece offers breathtaking views of
+              the city from its observation decks. Visitors from around the world come to experience its stunning
+              skyline views, luxury atmosphere, and spectacular light shows.</p>
+          </div>
+        </div>
+        <div class="carousel-item">
+          <img src="sydney_opera_house_1200x656.jpg" class="d-block w-100" alt="...">
+          <div class="carousel-caption d-none d-md-block">
+            <h5>Australia - Sydney Opera House</h5>
+            <p><b>The Sydney Opera House</b> is one of the most famous landmarks in Australia. Located in Sydney, it is
+              known for its unique sail-shaped design. This iconic building hosts concerts, theatre performances, and
+              cultural events. Visitors from around the world come to admire its architecture and enjoy beautiful views
+              of Sydney Harbour.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- destination -->
+  <section id="features" class="py-5 bg-light">
+    <div class="container text-center">
+
+      <h1 class="fw-bold">Why Choose TravelWithUs</h1>
+      <p class="text-muted mb-5">We make your travel experience easy, safe and unforgettable</p>
+
+      <div class="row text-center justify-content-center g-4">
+
+        <div class="col-lg-3 col-md-6">
+          <div class="feature-box p-4">
+            <i class="bi bi-globe fs-1 text-primary"></i>
+            <h5 class="mt-3">Worldwide Destinations</h5>
+            <p>Explore amazing destinations across the globe.</p>
+          </div>
+        </div>
+
+        <div class="col-lg-3 col-md-6">
+          <div class="feature-box p-4">
+            <i class="bi bi-cash-stack fs-1 text-primary"></i>
+            <h5 class="mt-3">Affordable Packages</h5>
+            <p>Best travel packages at competitive prices.</p>
+          </div>
+        </div>
+
+        <div class="col-lg-3 col-md-6">
+          <div class="feature-box p-4">
+            <i class="bi bi-headset fs-1 text-primary"></i>
+            <h5 class="mt-3">24/7 Support</h5>
+            <p>Our team is always ready to help you anytime.</p>
+          </div>
+        </div>
+
+        <div class="col-lg-3 col-md-6">
+          <div class="feature-box p-4">
+
+            <i class="bi bi-star-fill fs-1 text-primary"></i>
+            <h5 class="mt-3">Trusted by Travelers</h5>
+            <p>Thousands of happy customers trust our services.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+  <!--why  -->
+  <section style="background:#f8f9fa;">
+
+    <h1 class="text-center fw-bold">What Our Travelers Say</h1>
+    <p class="text-center text-muted">
+      Real experiences from people who traveled with us
+    </p>
+    <div class="container py-5">
+      <div class="row text-center">
+
+        <div class="col-lg-4 col-md-6 mb-4">
+          <div class="card shadow p-3">
+            <p>"Amazing experience! Everything was perfectly organized."</p>
+            <h6 class="fw-bold">Praveen</h6>
+            ⭐⭐⭐⭐⭐
+          </div>
+        </div>
+
+        <div class="col-lg-4 col-md-6 mb-4">
+          <div class="card shadow p-3">
+            <p>"Best travel agency! Our Maldives trip was unforgettable."</p>
+            <h6 class="fw-bold">Akhil</h6>
+            ⭐⭐⭐⭐⭐
+          </div>
+        </div>
+
+        <div class="col-lg-4 col-md-6 mb-4">
+          <div class="card shadow p-3">
+            <p>"Affordable packages and great support throughout the trip."</p>
+            <h6 class="fw-bold">Sindhu</h6>
+            ⭐⭐⭐⭐⭐
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+  <!-- review -->
+  <!-- Footer -->
+  <footer class="text-center text-lg-start  text-dark"
+    style="background: linear-gradient(to right, #dfe2fe, #b1cbfa, #8e98f5);" id="footer">
+    <!-- Section: Social media -->
+    <section class="d-flex justify-content-center justify-content-lg-between p-4 border-bottom">
+      <!-- Left -->
+      <div class="me-5 d-none d-lg-block">
+        <span>Get connected with us on social networks:</span>
+      </div>
+      <!-- Left -->
+
+      <!-- Right -->
+      <div>
+        <a href="https://www.facebook.com/login.php?next=https%3A%2F%2Fwww.facebook.com%2Foidc%2F%3Fapp_id%3D124024574287414%26redirect_uri%3Dhttps%253A%252F%252Fwww.instagram.com%252Faccounts%252Fsignupviafb%252F%26response_type%3Dcode%26scope%3Dopenid%2Bemail%2Bprofile%2Blinking%26state%3DATnFDLr3777o1ZExCfQcLGRo3rSHsHIFncsSITxXSEY4lMFpMH3H3BwjlD51d6-GERrYwauX4G6VW7fVUbKRY7kouwWC5xL65_q5X8uae14cqFRHLQfMjzIKGlpFu4AbdZIocKO4VU_sQAeWJxHKPaZDgU2tGLlg9aoBsSoYnav55wZZNRY8y2KT9ogLjuDW9CTrD_gTev58RRT0E5rzAc2WI0GWQbou-8tJdlwE5ZETy9ldgbGlJQarbMaacnw2As4bPL-Gv9_FsUYp6HB8sdUXhQ"
+          target="_blank" class="me-4 text-reset">
+          <i class="fab fa-facebook"></i>
+        </a>
+        <a href="https://x.com/" target="_blank" class="me-4 text-reset">
+          <i class="fab fa-twitter"></i>
+        </a>
+        <a href="https://www.google.co.in/index.html?zx=1772553296492&no_sw_cr=1" target="_blank"
+          class="me-4 text-reset">
+          <i class="fab fa-google"></i>
+        </a>
+        <a href="https://www.instagram.com/?utm_source=pwa_homescreen&__pwa=1" target="_blank" class="me-4 text-reset">
+          <i class="fab fa-instagram"></i>
+        </a>
+        <a href="https://www.linkedin.com/home?originalSubdomain=in" target="_blank" class="me-4 text-reset">
+          <i class="fab fa-linkedin"></i>
+        </a>
+        <a href="https://github.com/" target="_blank" class="me-4 text-reset">
+          <i class="fab fa-github"></i>
+        </a>
+      </div>
+      <!-- Right -->
+    </section>
+    <!-- Section: Social media -->
+
+    <!-- Section: Links  -->
+    <section class="" style="">
+      <div class="container text-center text-md-start mt-5">
+        <!-- Grid row -->
+        <div class="row mt-3">
+          <!-- Grid column -->
+          <div class="col-md-3 col-lg-4 col-xl-3 mx-auto mb-4">
+            <!-- Content -->
+            <h6 class=" fw-bold mb-4">
+              <i class="fa-solid fa-paper-plane" style="color: rgb(30, 48, 80);"></i> <b>Travel</b>WithUs
+            </h6>
+            <p>
+              At <b>TravelWithUs</b>, we believe travel should be exciting, easy, and accessible to everyone. From
+              beautiful destinations to well-planned tours, we help you create unforgettable travel experiences.
+            </p>
+          </div>
+
+          <div class="col-md-4 col-lg-3 col-xl-3 mx-auto mb-md-0 mb-4">
+            <!-- Links -->
+            <h6 class="text-uppercase fw-bold mb-4">Contact</h6>
+            <p><i class="fas fa-home me-3"></i> Bangalore, India</p>
+            <p>
+              <i class="fas fa-envelope me-3"></i>
+              travelwithus@gmail.com
+            </p>
+            <p><i class="fas fa-phone me-3"></i> + 91 9597957715</p>
+            <p><i class="fas fa-print me-3"></i> + 01 234 567 89</p>
+          </div>
+          <!-- Grid column -->
+        </div>
+        <!-- Grid row -->
+      </div>
+    </section>
+    <!-- Section: Links  -->
+
+    <!-- Copyright -->
+    <div class="text-center p-4 bg-black" style="background: linear-gradient(to right, #0e7490, #3b82f6, #4f46e5);
+">
+      © 2026 Copyright:
+      <a class="text-reset fw-bold"
+        href="https://www.wix.com/blog/business-growth?utm_source=bing&utm_medium=cpc&utm_campaign=506190451^1276534656014623^search%20-%20dsa&experiment_id=wix.com%2Fblog^b^^&msclkid=7d2f8c93085c1488dca4e53b377b1bf5"
+        target="_blank">TravelWithUs.com</a>
+    </div>
+    <!-- Copyright -->
+  </footer>
+  <!-- Footer -->
+</body>
+
+</html>
